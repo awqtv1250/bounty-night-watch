@@ -36,7 +36,9 @@ Demo script: DEMO.md. Build record: BUILD_LOG.md.
 
 - Repository: https://github.com/awqtv1250/bounty-night-watch
 - SonarQube Cloud project: [awqtv1250_bounty-night-watch](https://sonarcloud.io/project/overview?id=awqtv1250_bounty-night-watch)
-  (organization `awqtv1250`, automatic analysis; quality gate pending the next analysis after import)
+  (organization `awqtv1250`, automatic analysis; quality gate OK on main, verified via SonarCloud API)
 - Tests: `npm test` — 6/6 passing at build time
-- Autonomous run: 6-hour run started 2026-12-18 16:50 Asia/Shanghai via `scripts/run-6h.sh`,
-  with per-item checkpointing so a pull-the-plug restart resumes without duplicates
+- Autonomous run: completed 2026-12-18 23:08 to 2026-12-19 05:17 Asia/Shanghai
+  (6 h 09 min, 26 heartbeat cycles, every cycle ok=6 processed=6).
+  See RUN_LOG_SUMMARY.md and the full raw log at logs/night-run.log.
+- License: MIT

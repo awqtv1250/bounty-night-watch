@@ -5,3 +5,11 @@
 - Omega: @future-agi/omega-sdk/core/memory 1.5.0, agents scout+verifier with tools scout_scan/verifier_check.
 - Tests: npm test 6/6. Pull-the-plug: logs/pull-plug-test.log (kill -9 at 3/6, resume completed 6/6).
 - 6h autonomous run: scripts/run-6h.sh, log logs/night-run.log (real run, not fabricated).
+
+- 6h run completed: 2026-12-18 23:08 to 2026-12-19 05:17 Asia/Shanghai,
+  26 heartbeat cycles, every cycle ok=6 processed=6 agents=scout+verifier.
+  Summary: RUN_LOG_SUMMARY.md; full raw log committed as logs/night-run.log.
+- SonarQube Cloud quality gate on main: OK (verified via SonarCloud API,
+  reliability/security/maintainability ratings all A-equivalent value 1).
+- Demo video: bounty-night-watch-demo.mp4 (no face, English AI narration,
+  AI assistance disclosed in the upload package).

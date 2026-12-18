@@ -2,7 +2,8 @@ node_modules/
 state.json
 report.md
 tools/
-logs/night-run.log
 logs/run-6h.out
 logs/groq-proxy.log
 .env
+.video/
+*.mp4
