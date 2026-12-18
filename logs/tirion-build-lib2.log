@@ -1,0 +1,5 @@
+tirion: session sess_7df350e9edfe3c88
+tirion: provider retry 1, parameter recovery, retrying in 0s
+tirion: failed after 1m 11s, no tool calls, openai/gpt-oss-120b, 6,298 input and 32 output tokens, $0.002100, session sess_7df350e9edfe3c88
+error: provider stream failed: Tool call validation failed: tool call validation failed: parameters for tool apply_patch did not match schema: errors: [`/plan_id`: minLength: got 4, want 18, `/plan_id`: 'lib1' does not match pattern '^patch-[0-9a-f]{12}$'] (type=invalid_request_error, code=tool_use_failed)
+  next: retry it in the session with `tirion --resume sess_7df350e9edfe3c88`

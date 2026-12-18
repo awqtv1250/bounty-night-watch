@@ -1,0 +1,4 @@
+tirion: session sess_9c33988faa1c555c
+tirion: provider retry 1, parameter recovery, retrying in 0s
+OK
+tirion: completed in 1m 37s, no tool calls, openai/gpt-oss-120b, 6,193 input and 19 output tokens, $0.00, session sess_9c33988faa1c555c

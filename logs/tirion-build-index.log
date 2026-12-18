@@ -1,0 +1,5 @@
+tirion: session sess_74795af9279d281d
+tirion: provider retry 1, parameter recovery, retrying in 0s
+tirion: failed after 1m 59s, no tool calls, openai/gpt-oss-120b, 6,420 input and 42 output tokens, $0.002147, session sess_74795af9279d281d
+error: provider stream failed: Tool call validation failed: tool call validation failed: attempted to call tool 'read_slice' which was not in request.tools (type=invalid_request_error, code=tool_use_failed)
+  next: retry it in the session with `tirion --resume sess_74795af9279d281d`

@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "@future-agi/omega-core": "latest",
+    "@future-agi/omega-memory": "latest",
+    "@future-agi/omega-sdk": "latest"
+  },
+  "name": "bounty-night-watch",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/test.mjs",
+    "run:6h": "bash scripts/run-6h.sh",
+    "pull-plug": "bash scripts/pull-plug-test.sh"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Two Omega agents (Scout+Verifier) watching for explicitly free bounties overnight, checkpointed for pull-the-plug resume. Built with Tirion for WeMakeDevs Night Shift.",
+  "engines": {
+    "node": ">=22.18"
+  }
+}

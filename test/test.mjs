@@ -1,0 +1,13 @@
+import test from 'node:test'; import assert from 'node:assert';
+import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
+import {isFree,dedupe,verify,daysLeft,loadState,saveState,report} from '../src/lib.js';
+import {scout,verifier,scoutTool,verifierTool} from '../src/agents.js';
+const now=new Date('2026-12-18T00:00:00Z');
+test('isFree rejects paid/student/card',()=>{assert.equal(isFree({title:'X',terms:'entry fee'}),false);assert.equal(isFree({title:'Student-only grant'}),false);assert.equal(isFree({title:'Free hackathon',terms:'free'}),true);});
+test('dedupe by url',()=>assert.equal(dedupe([{url:'a'},{url:'a'},{url:'b'}]).length,2));
+test('verify deadline',()=>{assert.equal(verify({title:'A',deadline:'2027-01-01'},now).ok,true);assert.equal(verify({title:'A',deadline:'2026-01-01'},now).ok,false);assert.ok(daysLeft('2026-01-01',now)<0);});
+test('checkpoint roundtrip',()=>{const f=path.join(os.tmpdir(),'bnw-state.json');saveState(f,{processed:['x'],cycles:2});assert.deepEqual(loadState(f).processed,['x']);});
+test('omega agents + tools',async()=>{assert.equal(scout.spec.id,'scout');assert.equal(verifier.spec.id,'verifier');
+ const s=await scoutTool.execute({items:[{title:'Free',url:'u',deadline:'2027-01-01'},{title:'Paid entry fee',url:'v'}]});assert.equal(s.length,1);
+ const v=await verifierTool.execute({items:s});assert.equal(v[0].ok,true);});
+test('report sorted',()=>assert.match(report([{title:'B',deadline:'2027-02-01'},{title:'A',deadline:'2027-01-01'}],now),/A[\s\S]*B/));

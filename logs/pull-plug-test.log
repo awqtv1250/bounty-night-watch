@@ -1,0 +1,41 @@
+--- after kill -9 (mid-work) ---
+{
+  "processed": [
+    "https://www.wemakedevs.org/hackathons/nightshift",
+    "Sign-Speak IRIS 5 Hackathon",
+    "Cloud9 x JetBrains"
+  ],
+  "cycles": 1,
+  "updatedAt": "2026-12-18T08:47:11.039Z"
+}2026-12-18T08:47:20.007Z start agents=scout+verifier durationMin=0.2 cycleSec=2
+2026-12-18T08:47:20.012Z checkpoint processed=4 key=AWS Amplify Hackathon
+2026-12-18T08:47:20.012Z checkpoint processed=5 key=ContextCon Remember Everything
+2026-12-18T08:47:20.012Z checkpoint processed=6 key=Twilio Voice AI
+2026-12-18T08:47:20.036Z cycle=1 ok=6 processed=6 agents=scout+verifier
+2026-12-18T08:47:22.039Z cycle=2 ok=6 processed=6 agents=scout+verifier
+2026-12-18T08:47:24.041Z cycle=3 ok=6 processed=6 agents=scout+verifier
+2026-12-18T08:47:26.045Z cycle=4 ok=6 processed=6 agents=scout+verifier
+2026-12-18T08:47:28.050Z cycle=5 ok=6 processed=6 agents=scout+verifier
+2026-12-18T08:47:30.052Z cycle=6 ok=6 processed=6 agents=scout+verifier
+2026-12-18T08:47:32.055Z done
+--- resumed, final state ---
+{
+  "processed": [
+    "https://www.wemakedevs.org/hackathons/nightshift",
+    "Sign-Speak IRIS 5 Hackathon",
+    "Cloud9 x JetBrains",
+    "AWS Amplify Hackathon",
+    "ContextCon Remember Everything",
+    "Twilio Voice AI"
+  ],
+  "cycles": 7,
+  "updatedAt": "2026-12-18T08:47:32.055Z"
+}--- report ---
+# Bounty Night Watch morning report
+
+- WeMakeDevs Night Shift — deadline 2026-12-24T02:29:00+08:00 (6 days left) — https://www.wemakedevs.org/hackathons/nightshift
+- Sign-Speak IRIS 5 Hackathon — deadline 2027-01-01T12:59:00+08:00 (14 days left)
+- Cloud9 x JetBrains — deadline 2027-01-13T23:59:00+08:00 (27 days left)
+- AWS Amplify Hackathon — deadline 2027-01-16T15:59:00+08:00 (29 days left)
+- ContextCon Remember Everything — deadline 2027-01-18T15:59:00+08:00 (31 days left)
+- Twilio Voice AI — deadline 2027-01-26T23:59:00+08:00 (40 days left)

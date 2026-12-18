@@ -1,0 +1,5 @@
+tirion: session sess_a949a08a84b75967
+tirion: provider retry 1, parameter recovery, retrying in 0s
+tool: apply_patch, README2.md
+tirion: incomplete after 1m 55s, 1 tool call, 1 file, openai/gpt-oss-120b, 6,400 input and 283 output tokens, $0.002312, session sess_a949a08a84b75967
+warning: stopped at the model-request limit for one turn before the work was finished. Tirion used all 1 model requests available for this turn, continue it in the session with `tirion --resume sess_a949a08a84b75967`

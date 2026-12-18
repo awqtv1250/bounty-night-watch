@@ -1,0 +1,7 @@
+tirion: session sess_d947947e33964da1
+tirion: provider retry 1, parameter recovery, retrying in 0s
+tool: apply_patch, src/runner.js
+tool: shell, node -e "import('./src/runner.js').then(m=>m.run())"
+tool: shell, node -e "import('./src/runner.js').then(m=>m.run())", denied: `shell` is not available for this run: the `--allow-tool` / `allowTools` list restricts it to "*apply_patch*", which this tool does not match. Run restrictions are fixed before the run starts and cannot be widened from inside it: use the tools you have, or report what is blocked and why it is needed.
+tirion: incomplete after 26s, 2 tool calls, 1 denied, 1 file, openai/gpt-oss-120b, 6,477 input and 1,036 output tokens, $0.002585, session sess_d947947e33964da1
+warning: stopped at the model-request limit for one turn before the work was finished. Tirion used all 1 model requests available for this turn, continue it in the session with `tirion --resume sess_d947947e33964da1`
