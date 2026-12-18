@@ -30,5 +30,13 @@ npm run run:6h
 
 Built with Tirion (Sonar) using free Groq model via local proxy, no payment/card.
 
-SonarQube Cloud: sonar-project.properties + .github/workflows/sonar.yml (link pending repo + SONAR_TOKEN secret).
 Demo script: DEMO.md. Build record: BUILD_LOG.md.
+
+## Status
+
+- Repository: https://github.com/awqtv1250/bounty-night-watch
+- SonarQube Cloud project: [awqtv1250_bounty-night-watch](https://sonarcloud.io/project/overview?id=awqtv1250_bounty-night-watch)
+  (organization `awqtv1250`, automatic analysis; quality gate pending the next analysis after import)
+- Tests: `npm test` — 6/6 passing at build time
+- Autonomous run: 6-hour run started 2026-12-18 16:50 Asia/Shanghai via `scripts/run-6h.sh`,
+  with per-item checkpointing so a pull-the-plug restart resumes without duplicates
